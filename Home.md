@@ -17,3 +17,7 @@ Raj | Bengali | 76
 ### Journey Photo
 
 ![Alipurduar, West Bengal](https://github.com/Sayarbanerjee/myrepo1/blob/main/IMG20171228142127.jpg)
+
+#### Best Company For Mobiles
+
+[Samsung Mobiles](https://www.samsung.com/in/)
