@@ -4,6 +4,8 @@
 
 [Journey Photo](#Journey-Photo)
 
+[Best Company For Mobiles](#Best-Company-For-Mobiles)
+
 # Welcome to the myrepo1 wiki!
 
 ## Marks Table
