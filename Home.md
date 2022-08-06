@@ -1,8 +1,8 @@
-[Welcome to the myrepo1 wiki!] (Welcome-to-the-myrepo1-wiki!)
+[Welcome to the myrepo1 wiki!](Welcome-to-the-myrepo1-wiki!)
 
-[Marks Table] (Marks-Table)
+[Marks Table](Marks-Table)
 
-[Journey Photo] (Journey-Photo)
+[Journey Photo](Journey-Photo)
 
 # Welcome to the myrepo1 wiki!
 
